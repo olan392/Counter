@@ -1,0 +1,21 @@
+.btn {
+    border: none;
+    border-radius: 16px;
+    background-color: cyan;
+    width: 6em;
+    height: 2em;
+    font-size: 1em;
+    color: white;
+    text-align: center;
+}
+.btn:active {
+    background-color: #357475;
+}
+.counter {
+    font-size: 64px;
+    font-family: Arial;
+    text-align: center;
+}
+.buttons {
+    text-align: center;
+}
